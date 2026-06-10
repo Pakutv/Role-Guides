@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIDLANE CHAMPION GUIDE</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    background: #0D0F14;
+    color: #D0D6E8;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.8;
+  }
+  
+  .page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+  }
+  
+  .gold-border {
+    border: 40px solid #C9A84C;
+    background: #0D0F14;
+    max-width: 900px;
+    width: 100%;
+    padding: 60px;
+  }
+  
+  .title-page {
+    text-align: center;
+    background: linear-gradient(135deg, #0D0F14 0%, #1A1030 100%);
+    padding: 80px !important;
+  }
+  
+  .title-page h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 64px;
+    color: #C9A84C;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    font-weight: 700;
+  }
+  
+  .title-page .emoji {
+    font-size: 80px;
+    margin-bottom: 30px;
+  }
+  
+  .title-page .subtitle {
+    font-size: 24px;
+    color: #C9A84C;
+    font-weight: 300;
+    letter-spacing: 2px;
+  }
+  
+  .content h2 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 32px;
+    color: #C9A84C;
+    margin: 40px 0 20px 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  
+  .module-header {
+    background: #1A1E2A;
+    padding: 20px;
+    margin: -60px -60px 40px -60px;
+    padding: 40px 60px;
+  }
+  
+  .module-label {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 28px;
+    color: #C9A84C;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+  }
+  
+  .section-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 48px;
+    color: #C9A84C;
+    letter-spacing: 2px;
+    margin: 20px 0;
+  }
+  
+  h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 20px;
+    color: #C9A84C;
+    margin: 25px 0 15px 0;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  
+  ul {
+    margin: 15px 0 15px 30px;
+  }
+  
+  li {
+    margin: 10px 0;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  
+  .champion-box {
+    background: #1A1E2A;
+    border: 1px solid #2A2F40;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+  }
+  
+  .champion-name {
+    color: #C9A84C;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  
+  .champion-desc {
+    font-size: 14px;
+    color: #D0D6E8;
+  }
+  
+  .concept-box {
+    background: #1A1E2A;
+    border-left: 4px solid #C9A84C;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 4px;
+  }
+  
+  .concept-label {
+    color: #C9A84C;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  
+  .page-break {
+    page-break-after: always;
+  }
+  
+  .emoji-large { font-size: 28px; margin-right: 10px; }
+  
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 20px 0;
+  }
+  
+  .grid-box {
+    background: #1A1E2A;
+    border: 1px solid #2A2F40;
+    padding: 20px;
+    border-radius: 6px;
+  }
+  
+  .grid-box h4 {
+    color: #C9A84C;
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  
+  .grid-box ul {
+    margin-left: 20px;
+    font-size: 14px;
+  }
+  
+  .highlight {
+    color: #C9A84C;
+    font-weight: 600;
+  }
+  
+  @media (max-width: 768px) {
+    .gold-border { padding: 30px; border-width: 20px; }
+    .title-page h1 { font-size: 40px; }
+    .title-page .emoji { font-size: 50px; }
+    .section-title { font-size: 32px; }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: TITLE -->
+<div class="page">
+  <div class="gold-border title-page">
+    <div style="width: 200px; height: 200px; border: 4px solid #C9A84C; border-radius: 50%; margin: 0 auto 40px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+      <img src="paku-logo.png" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+    </div>
+    <h1>MIDLANE GUIDE</h1>
+    <div style="margin: 40px 0;"></div>
+    <div class="subtitle">Meistere deine Champions und dominiere die Mid Lane</div>
+  </div>
+</div>
+
+<!-- PAGE 2: DESCRIPTION -->
+<div class="page">
+  <div class="gold-border">
+    <h2 style="margin-top: 0;">📖 Kursbeschreibung</h2>
+    
+    <h3>🎯 Dein Ziel als Midlaner</h3>
+    <ul>
+      <li>Die richtige Champion-Pool auswählen</li>
+      <li>Wave Control meistern und Priorität schaffen</li>
+      <li>Effektiv roamen und die Map kontrollieren</li>
+      <li>Matchups verstehen und ausnutzen</li>
+      <li>Konsistent klettern und deinen Rank verbessern</li>
+    </ul>
+    
+    <h3>✅ Das lernst du in diesem Kurs</h3>
+    <ul>
+      <li><span class="highlight">Champion Pool</span> — Welche 2-3 Champions du spielen solltest</li>
+      <li><span class="highlight">Wave Control</span> — Die wichtigste Skill in der Mid Lane</li>
+      <li><span class="highlight">Roaming</span> — Wie du die Map kontrollierst</li>
+      <li><span class="highlight">Matchups</span> — Wie du gegen jeden Gegner gewinnst</li>
+    </ul>
+    
+    <div style="margin-top: 40px; padding: 20px; background: #1A1E2A; border-radius: 6px;">
+      <p style="color: #C9A84C; font-weight: 700; margin-bottom: 10px;">💡 Die Grundregel:</p>
+      <p>Die Mid Lane ist die wichtigste Rolle für Map-Kontrolle. Mit gutem Wave Management und Roaming kannst du dein ganzes Team dominieren.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 3: CHAMPION POOL - MODULE 1 -->
+<div class="page">
+  <div class="gold-border">
+    <div class="module-header">
+      <div class="module-label">MODUL 1</div>
+      <div class="section-title">Champion Pool auswählen</div>
+    </div>
+    
+    <h3>🎮 Die beste Champion-Pool</h3>
+    <p style="margin-bottom: 20px;">Spiele nur 2-3 Champions und beherrsche sie perfekt. Das ist besser als 10 verschiedene Champions zu spielen.</p>
+    
+    <h3>⭐ Top Midlane Champions</h3>
+    
+    <div class="champion-box">
+      <div class="champion-name">🔴 Annie — Der einfache Carry</div>
+      <div class="champion-desc">Point-and-Click Stun | Tibbers Team Fight | Sehr einfach<br>
+      <strong>Warum:</strong> Einer der einfachsten Champions für Team Fights. Flash + Tibbers besiegt Gegner sofort.<br>
+      <strong>Stärken:</strong> Einfache Mechaniken, starker Team Fight, gut zum Klettern</div>
+    </div>
+    
+    <div class="champion-box">
+      <div class="champion-name">💛 Lux — Der Support Champion</div>
+      <div class="champion-desc">Lange Reichweite | Single Target Stun | guter Support Flex<br>
+      <strong>Warum:</strong> Extrem lange Reichweite mit E und Q zum Stun. Dein Laser macht massiven Schaden. Kann auch Support spielen.<br>
+      <strong>Stärken:</strong> Sichere Reichweite, Stun-Potenzial, flexibler Pick</div>
+    </div>
+    
+    <div class="champion-box">
+      <div class="champion-name">⚫ Malzahar — Der Suppress Champion</div>
+      <div class="champion-desc">Ultimate Suppress | Voidlings | Lane Dominance<br>
+      <strong>Warum:</strong> Nether Grasp suppresst Gegner für 2,5 Sekunden — unmöglich zu entkommen. Voidlings geben massive Lane Pressure.<br>
+      <strong>Stärken:</strong> Starker Lane Bully, Unterdrückung, gutes Team Fighting</div>
+    </div>
+    
+    <h3>✅ So wählst du deine Pool</h3>
+    <div class="grid-2">
+      <div class="grid-box">
+        <h4>Champion 1: Safe Blind Pick</h4>
+        <p style="font-size: 14px; margin-bottom: 10px;">Spielbar gegen jedes Matchup ohne Nachteil</p>
+        <p style="color: #C9A84C; font-weight: 600;">Empfehlung: Annie</p>
+      </div>
+      <div class="grid-box">
+        <h4>Champion 2 & 3: Different Playstyles</h4>
+        <p style="font-size: 14px; margin-bottom: 10px;">Counter-Pick + Alternative Playstyle</p>
+        <p style="color: #C9A84C; font-weight: 600;">Empfehlung: Lux & Malzahar</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 4: WAVE CONTROL - MODULE 2 -->
+<div class="page">
+  <div class="gold-border">
+    <div class="module-header">
+      <div class="module-label">MODUL 2</div>
+      <div class="section-title">Wave Control meistern</div>
+    </div>
+    
+    <h3>📊 Die wichtigste Fähigkeit in der Mid Lane</h3>
+    <p style="margin-bottom: 20px;">Wo die Minion Wave sitzt, bestimmt, ob du traden kannst, roamen kannst, gegankt wirst oder sicher recallen kannst.</p>
+    
+    <h3>❄️ FREEZE</h3>
+    <div class="concept-box">
+      <div class="concept-label">Die gegnerische Wave größer machen, damit sie vor deinem Tower stoppt</div>
+      <p style="font-size: 14px; margin: 8px 0;">✅ <span class="highlight">Wie:</span> Töte nur wenige Minions, sodass die gegnerische Wave größer wird als deine<br>
+      ✅ <span class="highlight">Effekt:</span> Beide Wellen treffen sich vor deinem Tower. Gegner kann nur defensiv farmen<br>
+      ✅ <span class="highlight">Vorteil:</span> Der Gegner sitzt nun vor deinem Tower fest, kann nicht aggressiv spielen, dein Jungler hat ein freies Gank-Fenster<br>
+      ⚠️ Schwer zu halten — braucht Fokus</p>
+    </div>
+    
+    <h3>💥 SLOW PUSH</h3>
+    <div class="concept-box">
+      <div class="concept-label">Caster Minionen töten, Melee Minionen am Leben lassen</div>
+      <p style="font-size: 14px; margin: 8px 0;">✅ <span class="highlight">Wann:</span> Bevor du roamst<br>
+      ✅ <span class="highlight">Effekt:</span> Gegner verliert 2–3 Waves, wenn er dir folgt<br>
+      💡 <span class="highlight">Ergebnis:</span> Wenn er bleibt, crasht die Wave auf seinen Tower</p>
+    </div>
+    
+    <h3>⚡ FAST PUSH</h3>
+    <div class="concept-box">
+      <div class="concept-label">Mit Fähigkeiten die ganze Wave schnell töten</div>
+      <p style="font-size: 14px; margin: 8px 0;">✅ <span class="highlight">Wann:</span> Wenn du recall oder roam willst<br>
+      ✅ <span class="highlight">Effekt:</span> Tower Pressure + Zeit zum Roamen<br>
+      📌 <span class="highlight">Timing:</span> 25-30 Sekunden Roam Fenster</p>
+    </div>
+    
+    <h3>🔄 BOUNCE</h3>
+    <div class="concept-box">
+      <div class="concept-label">Wave in Enemy Tower pushen, damit sie resetzt und zu dir pusht</div>
+      <p style="font-size: 14px; margin: 8px 0;">✅ <span class="highlight">Strategie:</span> Setup für Freeze nach Recall<br>
+      💰 <span class="highlight">CS Gain:</span> Nächste Wave sicher farmen ohne Gegner Druck</p>
+    </div>
+    
+    <div style="margin-top: 30px; padding: 20px; background: #1A1E2A; border-radius: 6px; border-left: 4px solid #C9A84C;">
+      <p style="font-weight: 700; color: #C9A84C; margin-bottom: 8px;">🏆 Die goldene Regel:</p>
+      <p style="font-size: 14px;">Verlasse NIEMALS die Lane mit einer Wave, die zu dir pusht. Sonst verlierst du CS, XP und möglicherweise Tower-Platten.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 5: ROAMING - MODULE 3 -->
+<div class="page">
+  <div class="gold-border">
+    <div class="module-header">
+      <div class="module-label">MODUL 3</div>
+      <div class="section-title">Roaming kontrollieren</div>
+    </div>
+    
+    <h3>🗺️ Der Vorteil von der Mid Lane</h3>
+    <p style="margin-bottom: 20px;">Nur die Mid Lane hat gleichzeitigen Zugang zu beiden Side Lanes und zum Jungle. Ein Midlaner, der gut roamt, kontrolliert das ganze Spiel.</p>
+    
+    <h3>✅ WANN du roamen sollst</h3>
+    
+    <div class="concept-box">
+      <div class="concept-label">⏰ Nach einer Cannon Wave in Enemy Tower</div>
+      <p style="font-size: 14px; margin: 8px 0;">Du hast <span class="highlight">25-30 Sekunden</span> bevor die nächste Wave ankommt. Das ist dein größtes Roam Fenster.</p>
+    </div>
+    
+    <div class="concept-box">
+      <div class="concept-label">⚔️ Wenn dein Jungler einen Fight hat</div>
+      <p style="font-size: 14px; margin: 8px 0;">Mid Priority (deine Wave gepusht) entscheidet, wer Jungle-Skirmishes gewinnt.</p>
+    </div>
+    
+    <div class="concept-box">
+      <div class="concept-label">🎯 Wenn ein Gegner überextended ist</div>
+      <p style="font-size: 14px; margin: 8px 0;">Die beste Gank-Chance — der Gegner ist zu weit vorne und kann nicht entkommen.</p>
+    </div>
+    
+    <div class="concept-box">
+      <div class="concept-label">👟 Nach erstem Boots Recall</div>
+      <p style="font-size: 14px; margin: 8px 0;">Mehr Bewegungsgeschwindigkeit = flexibleres Roaming-Timing.</p>
+    </div>
+    
+    <h3>❌ WANN du NICHT roamen sollst</h3>
+    
+    <div class="concept-box" style="border-left-color: #E74C3C;">
+      <div class="concept-label" style="color: #E74C3C;">Wave pushed zu dir</div>
+      <p style="font-size: 14px; margin: 8px 0;">Du verlierst 1–2 Waves CS + XP. Fast nie lohnenswert.</p>
+    </div>
+    
+    <div class="concept-box" style="border-left-color: #E74C3C;">
+      <div class="concept-label" style="color: #E74C3C;">Kein Vision vom gegnerischen Jungler</div>
+      <p style="font-size: 14px; margin: 8px 0;">Du könntest in 2v2 oder 2v3 gehen statt 2v1. Zu riskant.</p>
+    </div>
+    
+    <div class="concept-box" style="border-left-color: #E74C3C;">
+      <div class="concept-label" style="color: #E74C3C;">Target Lane hat kein CC</div>
+      <p style="font-size: 14px; margin: 8px 0;">Gank ohne Setup = niedrige Erfolgsquote. Lieber farmen.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 6: MATCHUPS - MODULE 4 -->
+<div class="page">
+  <div class="gold-border">
+    <div class="module-header">
+      <div class="module-label">MODUL 4</div>
+      <div class="section-title">Matchups verstehen</div>
+    </div>
+    
+    <h3>🛡️ Matchup Variationen in der Mid Lane</h3>
+    <p style="margin-bottom: 20px;">Die Mid Lane hat die meisten verschiedenen Matchups im Spiel. Deine Win Condition in jedem Matchup zu kennen ist essentiell.</p>
+    
+    <h3>1️⃣ MAGE VS ASSASSIN</h3>
+    <div class="concept-box">
+      <div class="concept-label">Strategie: Sicher farmen → Outscale</div>
+      <p style="font-size: 14px; margin: 8px 0;"><strong>⚠️ Respektiere:</strong> Level 2, Level 6 Power Spikes<br>
+      <strong>Defensive:</strong> Seeker's Armguard (vs AD) oder Mercury Treads (vs AP)<br>
+      <strong>Win Condition:</strong> Du gewinnst Team Fights, sie gewinnen Solo Kills</p>
+    </div>
+    
+    <h3>2️⃣ MAGE VS MAGE</h3>
+    <div class="concept-box">
+      <div class="concept-label">Strategie: Trade nach Cooldowns</div>
+      <p style="font-size: 14px; margin: 8px 0;"><strong>💡 Trick:</strong> Wenn der Gegner die Hauptdamage-Fähigkeit auf die Wave nutzt, hast du 6–10 Sekunden, um kostenlos zu handeln<br>
+      <strong>Fokus:</strong> Cooldowns tracken und bestrafen</p>
+    </div>
+    
+    <h3>3️⃣ ASSASSIN VS MAGE</h3>
+    <div class="concept-box">
+      <div class="concept-label">Strategie: Aggressiv auf Power Spikes spielen</div>
+      <p style="font-size: 14px; margin: 8px 0;"><strong>⚡ Power Spikes:</strong> Level 2, Level 6 — All-In, wenn möglich<br>
+      <strong>Ziel:</strong> Kills ausbauen, nicht passiv farmen</p>
+    </div>
+    
+    <h3>4️⃣ MELEE VS RANGE</h3>
+    <div class="concept-box">
+      <div class="concept-label">Strategie: Short Trades + Escape</div>
+      <p style="font-size: 14px; margin: 8px 0;"><strong>Early Game:</strong> Level 1–2 CS abgeben, wenn nötig<br>
+      <strong>Fenster:</strong> All-In, wenn deine Key Fähigkeiten verfügbar sind<br>
+      <strong>Technik:</strong> Gap Closer → Trade → Disengage</p>
+    </div>
+    
+    <h3>💡 PRO TIPP: Loading Screen Analysis</h3>
+    <div style="background: #1A1E2A; padding: 15px; border-radius: 6px; margin-top: 20px;">
+      <p style="font-size: 14px; margin-bottom: 10px;"><strong>Überprüfe die Summoner-Spells des Gegners:</strong></p>
+      <ul style="margin-left: 20px; font-size: 14px;">
+        <li><strong>Teleport?</strong> → Der Gegner spielt zum Skalieren. Bestrafe das Early Game.</li>
+        <li><strong>Ignite?</strong> → Der Gegner spielt zum Kill. Respektiere die Kill-Gefahr.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 7: SUMMARY -->
+<div class="page">
+  <div class="gold-border">
+    <h2 style="margin-top: 0; text-align: center; font-size: 48px;">🏆 Dein Erfolgs-Pfad</h2>
+    
+    <div style="margin: 40px 0; padding: 30px; background: linear-gradient(135deg, #1A1E2A 0%, #2A2F40 100%); border-radius: 8px; border: 2px solid #C9A84C;">
+      <h3 style="text-align: center; margin-top: 0;">Schritt 1: Champion Pool</h3>
+      <p style="text-align: center; font-size: 15px; margin-bottom: 20px;">Wähle 2–3 Champions aus und beherrsche sie perfekt</p>
+      
+      <h3 style="text-align: center;">Schritt 2: Wave Control</h3>
+      <p style="text-align: center; font-size: 15px; margin-bottom: 20px;">Lerne Freeze, Slow Push, Fast Push und Bounce</p>
+      
+      <h3 style="text-align: center;">Schritt 3: Roaming</h3>
+      <p style="text-align: center; font-size: 15px; margin-bottom: 20px;">Nutze deine Priority, um die Map zu kontrollieren</p>
+      
+      <h3 style="text-align: center;">Schritt 4: Matchup Mastery</h3>
+      <p style="text-align: center; font-size: 15px;">Verstehe deine Win Condition gegen jeden Gegner</p>
+    </div>
+    
+    <div style="margin-top: 40px; text-align: center;">
+      <p style="font-size: 18px; color: #C9A84C; font-weight: 700; margin-bottom: 15px;">💪 Die Realität:</p>
+      <p style="font-size: 15px; line-height: 1.8;">Mit gutem <span class="highlight">Wave Control</span>, <span class="highlight">Roaming</span> und <span class="highlight">Matchup-Wissen</span> kannst du deinen Rank massiv verbessern. Die Mid Lane ist die Map-Controller-Position — nutze das!</p>
+    </div>
+    
+    <div style="margin-top: 50px; padding: 20px; background: #1A1E2A; border-radius: 6px; text-align: center; border: 2px solid #C9A84C;">
+      <p style="color: #C9A84C; font-weight: 700; font-size: 16px;">🎮 Viel Erfolg auf der Mid Lane! 🎮</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
